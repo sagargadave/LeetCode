@@ -1,7 +1,7 @@
 class Solution {
     public int maxProfit(int[] prices) {
 
-        int stock = prices[0], profit = 0;
+        int profit = 0, stock = prices[0];
 
         for (int price : prices) {
 
